@@ -1,4 +1,4 @@
-# Hi, I'm daamixon 👋1
+# Hi, I'm daamixon 👋
 
 ## About Me
 
